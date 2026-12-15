@@ -1,3 +1,4 @@
+
 # Hero
 
 ## Nile Autonomous Operations for Your Network
@@ -32,6 +33,23 @@ flowchart LR
 
 From site activation through daily operations, Nile connects the approved design, live telemetry, and authorized actions.
 
+## What Autonomous Operations delivers
+
+Bring sites online faster, simplify maintenance, and manage network growth and change with the same set of tools.
+
+| Attribute | Headline | Website copy | Card link |
+| --- | --- | --- | --- |
+| **Automated** | Move faster | Activate sites faster with AI-guided setup. Resolve supported issues automatically and verify recovery. | Watch a network recover (`#demo`) |
+| **Simple** | Simplify maintenance | Automate approved software upgrades and security patches in agreed maintenance windows, then verify service health. | See how updates work (`#work-operate-capability-4`) |
+| **Scalable** | Operate consistently as you grow | Use the same activation, monitoring, and maintenance workflows as you add sites. Apply what you learn across them. | See a multisite example (`#learn-example-title`) |
+| **Adaptable** | Manage change with confidence | Use the Digital Twin to assess planned changes before rollout, then check service health after changes go live. | Explore change workflows (`#change-workflow`) |
+
+> [!CALLOUT]
+>
+> **Guidance.** Place the four clickable cards above the Service Activation and Service Operations and Optimization sections. The Simple card opens the maintenance details. The Scalable card leads to the example of identifying other Nile-managed sites running affected software, prioritizing patching, and verifying service health. The Adaptable card leads to the Adapt workflow in Network Lifecycle.
+
+## Supporting capabilities
+
 ### AI Topology with Digital Twin
 
 Use the approved design and live telemetry to see what should be deployed, what changed, and what is running.
@@ -40,9 +58,9 @@ Use the approved design and live telemetry to see what should be deployed, what 
 
 Guide installation and validation with Nile Nav, then verify the site against its approved design before cutover.
 
-### Optimization and Software Upgrades
+### Software Upgrades and Patching
 
-Monitor and optimize network performance, roll out approved software upgrades in agreed maintenance windows, and verify service health afterward.
+Roll out approved software upgrades and security patches in agreed maintenance windows, then verify service health.
 
 ### AI Root Cause Analysis
 
@@ -98,7 +116,7 @@ Nile reported more than 99% fewer support tickets for Nile Access Service compar
 
 [Read Nile’s published result](https://nilesecure.com/press-releases/niles-mission-to-deliver-autonomous-campus-networks-sees-record-growth-in-2024/)
 
-### No Outages
+### 67% Fewer Outages
 
 Concordia University, St. Paul reported 67% fewer outages in its first eight months after adopting Nile.
 
