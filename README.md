@@ -98,7 +98,7 @@ Nile reported more than 99% fewer support tickets for Nile Access Service compar
 
 [Read Nile’s published result](https://nilesecure.com/press-releases/niles-mission-to-deliver-autonomous-campus-networks-sees-record-growth-in-2024/)
 
-### 67% Fewer Outages
+### No Outages
 
 Concordia University, St. Paul reported 67% fewer outages in its first eight months after adopting Nile.
 
