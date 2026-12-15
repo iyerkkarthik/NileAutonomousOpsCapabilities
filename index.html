@@ -829,6 +829,83 @@ details > summary.explore-toggle::after {
   .work-summary-operate .work-summary-list {grid-template-columns:minmax(0,1fr)}
 }
 </style>
+<style>
+.ao-attributes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(12px, 1.6vw, 22px);
+  list-style: none;
+  margin: 0 0 clamp(28px, 4vw, 52px);
+  padding: 0;
+}
+.ao-attribute {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+  padding: clamp(16px, 2vw, 24px);
+  border: 1px solid #c8d9ed;
+  border-radius: 16px;
+  background: linear-gradient(155deg, #f0f6ff, #fff 66%);
+  color: var(--navy);
+  text-decoration: none;
+}
+.ao-attribute:hover, .ao-attribute:focus-visible {
+  border-color: #195abd;
+  box-shadow: 0 6px 18px rgba(7, 47, 104, .10);
+}
+.ao-attribute:focus-visible {
+  outline: 2px solid #195abd;
+  outline-offset: 3px;
+}
+.ao-attribute-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 16px;
+  border: 1px solid #c9dcf7;
+  border-radius: 12px;
+  background: #e5efff;
+  color: #104da7;
+}
+.ao-attribute-icon .nile-icon { width: 24px; height: 24px }
+.ao-attribute-label {
+  color: #104da7;
+  font-size: .78rem;
+  font-weight: 750;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.ao-attribute h3 {
+  margin: 6px 0 8px;
+  font-size: clamp(1.12rem, 1.55vw, 1.35rem);
+  line-height: 1.24;
+  letter-spacing: -.02em;
+}
+.ao-attribute p {
+  margin: 0 0 18px;
+  color: var(--muted);
+  line-height: 1.5;
+  font-size: .95rem;
+}
+.ao-attribute-action {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: auto;
+  font-size: .875rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+@media (max-width: 980px) {
+  .ao-attributes { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+}
+@media (max-width: 540px) {
+  .ao-attributes { grid-template-columns: 1fr }
+}
+</style>
 </head><body>
 <svg class="nile-icon-library" xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" focusable="false"><defs>
 <symbol id="nile-icon-agent" viewBox="0 0 132.46 106.13" fill="currentColor"><g><g><path d="M132.46 59.29C132.46 48.39 123.98 39.45 113.27 38.68L113.27 33.76C113.27 15.14 98.13 0 79.52 0L52.95 0C34.33 0 19.19 15.14 19.19 33.75L19.19 38.67C8.48 39.45 0 48.38 0 59.29 0 70.2 9.28 79.98 20.69 79.98 21.52 79.98 22.19 79.31 22.19 78.48L22.19 33.76C22.19 16.8 35.99 3.01 52.94 3.01L79.51 3.01C96.47 3.01 110.26 16.81 110.26 33.76L110.26 80.22C110.26 89.97 102.32 97.91 92.57 97.91L79.25 97.91 79.25 94.18C79.25 93.35 78.58 92.68 77.75 92.68L57.37 92.68C56.54 92.68 55.87 93.35 55.87 94.18L55.87 104.64C55.87 105.47 56.54 106.14 57.37 106.14L77.75 106.14C78.58 106.14 79.25 105.47 79.25 104.64L79.25 100.91 92.57 100.91C103.98 100.91 113.26 91.63 113.26 80.22L113.26 79.91C123.97 79.14 132.45 70.2 132.45 59.3ZM3 59.29C3 50.04 10.14 42.44 19.19 41.68L19.19 76.91C10.14 76.14 3 68.54 3 59.3ZM76.26 103.13 58.88 103.13 58.88 95.67 76.26 95.67 76.26 103.13ZM113.27 76.9 113.27 41.67C122.32 42.44 129.46 50.04 129.46 59.28 129.46 68.52 122.32 76.13 113.27 76.89Z" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" fill="currentColor" fill-opacity="1"/><path d="M70.75 69.76C70.81 69.89 70.93 70.04 71.09 70.22 71.25 70.4 71.49 70.48 71.81 70.48L72.77 70.48C73.03 70.48 73.25 70.38 73.44 70.19 73.63 70 73.73 69.77 73.73 69.52 73.73 69.36 73.7 69.18 73.63 68.99L61.49 37.84C61.36 37.52 61.19 37.28 60.99 37.12 60.78 36.96 60.49 36.88 60.1 36.88L58.47 36.88C58.09 36.88 57.79 36.96 57.58 37.12 57.37 37.28 57.2 37.52 57.08 37.84L44.94 68.99C44.88 69.18 44.84 69.36 44.84 69.52 44.84 69.78 44.94 70 45.13 70.19 45.32 70.38 45.55 70.48 45.8 70.48L46.76 70.48C47.08 70.48 47.33 70.39 47.5 70.22 47.68 70.04 47.78 69.89 47.81 69.76L50.79 62.08 67.78 62.08 70.76 69.76ZM51.93 59.2 59.27 40.29 66.61 59.2 51.92 59.2Z" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" fill="currentColor" fill-opacity="1"/><path d="M85.2 70.48C85.52 70.48 85.78 70.38 85.97 70.19 86.16 70 86.26 69.74 86.26 69.42L86.26 37.93C86.26 37.61 86.16 37.35 85.97 37.16 85.78 36.97 85.52 36.87 85.2 36.87L84.29 36.87C83.97 36.87 83.71 36.97 83.52 37.16 83.33 37.35 83.23 37.61 83.23 37.93L83.23 69.42C83.23 69.74 83.33 70 83.52 70.19 83.71 70.38 83.97 70.48 84.29 70.48L85.2 70.48Z" stroke="none" stroke-width="1" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="4" fill="currentColor" fill-opacity="1"/></g></g></symbol>
@@ -1025,8 +1102,46 @@ details > summary.explore-toggle::after {
 <section class="section customer-work light-band" id="what-changes" aria-labelledby="work-title">
   <div class="wrap">
     <p class="eyebrow">Power of Nile Autonomous Operations</p>
-    <h2 id="work-title">Activate services faster and operate with less effort and risk</h2>
-    <p class="work-intro">Explore how Autonomous Operations activates your service and keeps your live network performing.</p>
+    <h2 id="work-title">What Autonomous Operations delivers</h2>
+    <p class="work-intro">Bring sites online faster, simplify maintenance, and manage network growth and change with the same set of tools.</p>
+    <ul class="ao-attributes" aria-label="Benefits of Nile Autonomous Operations">
+      <li>
+        <a class="ao-attribute" href="#demo">
+          <span class="ao-attribute-icon" aria-hidden="true"><svg class="nile-icon" viewBox="0 0 32 32" focusable="false"><use href="#nile-icon-autonomy" width="32" height="32"/></svg></span>
+          <span class="ao-attribute-label">Automated</span>
+          <h3>Move faster</h3>
+          <p>Activate sites faster with AI-guided setup. Resolve supported issues automatically and verify recovery.</p>
+          <span class="ao-attribute-action">Watch a network recover <span aria-hidden="true">↓</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="ao-attribute" href="#work-operate-capability-4">
+          <span class="ao-attribute-icon" aria-hidden="true"><svg class="nile-icon" viewBox="0 0 32 32" focusable="false"><use href="#nile-icon-security-operator" width="32" height="32"/></svg></span>
+          <span class="ao-attribute-label">Simple</span>
+          <h3>Simplify maintenance</h3>
+          <p>Automate approved software upgrades and security patches in agreed maintenance windows, then verify service health.</p>
+          <span class="ao-attribute-action">See how updates work <span aria-hidden="true">↓</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="ao-attribute" href="#learn-example-title">
+          <span class="ao-attribute-icon" aria-hidden="true"><svg class="nile-icon" viewBox="0 0 32 32" focusable="false"><use href="#nile-icon-switches" width="32" height="32"/></svg></span>
+          <span class="ao-attribute-label">Scalable</span>
+          <h3>Operate consistently as you grow</h3>
+          <p>Use the same activation, monitoring, and maintenance workflows as you add sites. Apply what you learn across them.</p>
+          <span class="ao-attribute-action">See a multisite example <span aria-hidden="true">↓</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="ao-attribute" href="#change-workflow">
+          <span class="ao-attribute-icon" aria-hidden="true"><svg class="nile-icon" viewBox="0 0 32 32" focusable="false"><use href="#nile-icon-adapt" width="32" height="32"/></svg></span>
+          <span class="ao-attribute-label">Adaptable</span>
+          <h3>Manage change with confidence</h3>
+          <p>Use the Digital Twin to assess planned changes before rollout, then check service health after changes go live.</p>
+          <span class="ao-attribute-action">Explore change workflows <span aria-hidden="true">↓</span></span>
+        </a>
+      </li>
+    </ul>
     <div class="work-stages">
       <article class="work-stage" id="work-panel-launch" aria-labelledby="launch-work-title">
         <header class="work-stage-header">
@@ -1419,9 +1534,9 @@ details > summary.explore-toggle::after {
         <span class="lifecycle-card-action" id="lifecycle-card-operate">Explore operations <span aria-hidden="true">→</span></span>
       </a>
     </article>
-    <article>
+    <article id="change-workflow">
       <a class="lifecycle-card" href="nile_lifecycle_operations.html#adapt" aria-labelledby="lifecycle-card-adapt">
-        <h4 class="nile-icon-label"><span class="nile-icon-tile" aria-hidden="true"><svg class="nile-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><use href="#nile-icon-adapt" width="32" height="32"/></svg></span><span>Adapt</span></h4><p>Review the impact of planned changes, approve the rollout, and check service health afterward.</p>
+        <h4 class="nile-icon-label"><span class="nile-icon-tile" aria-hidden="true"><svg class="nile-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><use href="#nile-icon-adapt" width="32" height="32"/></svg></span><span>Adapt</span></h4><p>Use the Digital Twin to review the impact of planned changes. Approve the rollout and verify service health afterward.</p>
         <span class="lifecycle-card-action" id="lifecycle-card-adapt">Explore network changes <span aria-hidden="true">→</span></span>
       </a>
     </article>
@@ -1879,4 +1994,17 @@ const faq=[...document.querySelectorAll('#faq details')].map(d=>({'@type':'Quest
 })();
 </script>
 
+<script>
+  (() => {
+    const maintenance = document.getElementById('work-operate-capability-4');
+    const maintenanceHash = '#' + maintenance.id;
+    const maintenanceCard = document.querySelector('.ao-attributes a[href="' + maintenanceHash + '"]');
+    const openMaintenance = () => {
+      if (location.hash === maintenanceHash) maintenance.open = true;
+    };
+    maintenanceCard.addEventListener('click', () => { maintenance.open = true; });
+    window.addEventListener('hashchange', openMaintenance);
+    openMaintenance();
+  })();
+</script>
 </body></html>
